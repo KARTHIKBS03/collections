@@ -1,0 +1,3 @@
+101,CityA - CityB,40,40
+102,CityB - CityC,30,30
+103,CityC - CityD,35,35
